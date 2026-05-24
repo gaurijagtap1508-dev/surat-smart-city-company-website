@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Surat Smart City Development Limited</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* Top Bar */
+.top-bar{
+    background:linear-gradient(90deg,#0b3d91,#002366);
+    color:white;
+    padding:8px;
+    text-align:center;
+    font-size:14px;
+}
+
+/* Header */
+.gov-header{
+    background:white;
+    border-bottom:4px solid #ffc107;
+}
+.gov-header img{ height:65px; }
+
+/* Navbar */
+.navbar{
+    background:#0b3d91;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.navbar .nav-link{
+    color:white !important;
+    margin:0 10px;
+    font-weight:500;
+    transition:0.3s;
+}
+.navbar .nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad');
+    background-size:cover;
+    background-position:center;
+    height:95vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+    animation:fadeDown 1.5s ease;
+}
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Button */
+.btn-gov{
+    background:#ffc107;
+    color:black;
+    font-weight:600;
+    transition:0.3s;
+}
+.btn-gov:hover{
+    background:#ffca2c;
+    transform:translateY(-5px);
+}
+
+/* Section Title */
+.section-title{
+    font-weight:700;
+    color:#0b3d91;
+}
+
+/* Cards */
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Notice */
+.notice-box{
+    background:#fff3cd;
+    padding:15px;
+    border-left:6px solid #ffc107;
+    font-weight:500;
+    border-radius:5px;
+}
+
+/* Counter */
+.counter-box{
+    padding:30px;
+}
+.counter-box h2{
+    font-size:40px;
+    font-weight:700;
+    color:#0b3d91;
+}
+
+/* Gallery */
+.gallery img{
+    transition:0.4s;
+    border-radius:10px;
+}
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* Footer */
+footer{
+    background:linear-gradient(90deg,#002366,#0b3d91);
+    color:white;
+    padding:30px 0;
+}
+footer a{
+    color:white;
+    text-decoration:none;
+}
+footer a:hover{
+    color:#ffc107;
+}
+
+/* Back to Top */
+#topBtn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    background:#ffc107;
+    color:black;
+    border:none;
+    padding:10px 15px;
+    border-radius:50%;
+    display:none;
+    cursor:pointer;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+.section-title{
+    font-size:40px;
+    font-weight:700;
+    color:#0d4d86;
+}
+
+.circle-box{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#7cc4e8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    position:relative;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.circle-box h3{
+    font-size:28px;
+    font-weight:700;
+    margin:0;
+}
+
+.circle-label{
+    background:#0d4d86;
+    color:white;
+    padding:8px 15px;
+    border-radius:8px;
+    margin-top:10px;
+    font-weight:600;
+    font-size:14px;
+    display:inline-block;
+}
+
+.info-box{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    border:1px solid #ddd;
+}
+
+.highlight{
+    color:#ff6600;
+    font-weight:700;
+}
+
+.map-img{
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.description{
+    font-size:17px;
+    margin-top:30px;
+    line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+Government of India | Smart Cities Mission
+</div>
+
+<div class="gov-header py-3">
+<div class="container d-flex align-items-center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg">
+<div class="ms-3">
+<h4 class="mb-0 fw-bold">Surat Smart City Development Limited</h4>
+<small>Ministry of Housing and Urban Affairs</small>
+</div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse justify-content-end" id="nav">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<div class="container">
+<h1>Transforming Surat into a Smart Future</h1>
+<p class="lead mt-3">Sustainable • Digital • Citizen Friendly</p>
+<a href="#projects" class="btn btn-gov btn-lg mt-3">Explore Projects</a>
+</div>
+</section>
+
+<section class="py-4">
+<div class="container">
+<div class="notice-box">
+📢 Smart Parking Tender Open | 🌱 Green Energy Approved | 🗓 Public Meeting 25 March
+</div>
+</div>
+</section>
+
+<section class="py-5 text-center" id="about">
+<div class="container">
+<h2 class="section-title mb-4">About Smart City Mission</h2>
+<p class="w-75 mx-auto">
+Enhancing infrastructure, governance and sustainable development for citizens.
+</p>
+</div>
+</section>
+
+<section class="py-5 bg-light" id="projects">
+<div class="container">
+<h2 class="section-title text-center mb-5">Major Projects</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Roads</h5>
+<p>Advanced traffic monitoring system.</p>
+
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project1">
+View Details
+</button>
+
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="card-img-top">
+<div class="card-body text-center">
+<h5>Green Energy</h5>
+<p>Solar powered public infrastructure.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project2">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Surveillance</h5>
+<p>City-wide monitoring system.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project3">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 1 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Roads Development</h5>
+<p>AI-based traffic monitoring & signal system.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project4">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="card-img-top">
+<div class="card-body text-center">
+<h5>Solar Energy Grid</h5>
+<p>Citywide solar rooftop implementation.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project5">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Surveillance</h5>
+<p>Integrated CCTV monitoring network.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project6">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 4 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="card-img-top">
+<div class="card-body text-center">
+<h5>Riverfront Development</h5>
+<p>Beautification and public recreation zones.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project7">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 5 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Parking System</h5>
+<p>Real-time parking slot availability.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project8">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 6 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top">
+<div class="card-body text-center">
+<h5>Digital Governance Portal</h5>
+<p>Online citizen service platform.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project9">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 7 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497366216548-37526070297c" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Classrooms</h5>
+<p>Digital infrastructure in schools.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project10">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+
+<!-- Project 9 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="card-img-top">
+<div class="card-body text-center">
+<h5>Public Wi-Fi Network</h5>
+<p>Free Wi-Fi hotspots across city.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project11">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 10 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" class="card-img-top">
+<div class="card-body text-center">
+<h5>Waste Management System</h5>
+<p>Smart garbage monitoring system.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project12">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+<!-- Project 11 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf" class="card-img-top">
+<div class="card-body text-center">
+<h5>Smart Health Centers</h5>
+<p>Digitized health service records.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project13">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+
+<!-- Project 13 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" class="card-img-top">
+<div class="card-body text-center">
+<h5>Metro Connectivity</h5>
+<p>Urban mobility improvement project.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project14">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+
+<!-- Project 15 -->
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top">
+<div class="card-body text-center">
+<h5>Disaster Management System</h5>
+<p>Real-time emergency alert network.</p>
+<button class="btn btn-gov btn-sm"
+data-bs-toggle="modal"
+data-bs-target="#project15">
+View Details
+</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+</div>
+</div>
+</section>
+
+<section class="py-5 text-center">
+<div class="container">
+<div class="row">
+<div class="col-md-3 counter-box"><h2 class="counter" data-target="120">0</h2><p>Projects Completed</p></div>
+<div class="col-md-3 counter-box"><h2 class="counter" data-target="25">0</h2><p>Ongoing Projects</p></div>
+<div class="col-md-3 counter-box"><h2 class="counter" data-target="15">0</h2><p>Open Tenders</p></div>
+<div class="col-md-3 counter-box"><h2 class="counter" data-target="500000">0</h2><p>Citizens Benefited</p></div>
+</div>
+</div>
+</section>
+
+<section class="py-5 bg-light gallery" id="gallery">
+<div class="container">
+<h2 class="section-title text-center mb-5">Project Gallery</h2>
+<div class="row g-3">
+
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="img-fluid shadow"></div>
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df" class="img-fluid shadow"></div>
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="img-fluid shadow"></div>
+
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" class="img-fluid shadow"></div>
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="img-fluid shadow"></div>
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c" class="img-fluid shadow"></div>
+<div class="col-md-3"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="img-fluid shadow"></div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= SERVICES SECTION ================= -->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Our Services</h2>
+      <p class="text-muted">Providing Smart, Digital and Sustainable Solutions</p>
+      <hr class="w-25 mx-auto">
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-building fs-1 text-primary"></i>
+          </div>
+          <h5 class="fw-bold">Infrastructure Development</h5>
+          <p class="text-muted">
+            Modern roads, bridges and smart public infrastructure for better connectivity.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-lightning-charge fs-1 text-warning"></i>
+          </div>
+          <h5 class="fw-bold">Green Energy Solutions</h5>
+          <p class="text-muted">
+            Solar power projects and renewable energy implementation across the city.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-shield-check fs-1 text-success"></i>
+          </div>
+          <h5 class="fw-bold">Public Safety & Security</h5>
+          <p class="text-muted">
+            Smart surveillance systems and digital monitoring for citizen safety.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-wifi fs-1 text-info"></i>
+          </div>
+          <h5 class="fw-bold">Digital Connectivity</h5>
+          <p class="text-muted">
+            Free public Wi-Fi and digital governance platforms.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-recycle fs-1 text-success"></i>
+          </div>
+          <h5 class="fw-bold">Waste Management</h5>
+          <p class="text-muted">
+            Smart waste collection and eco-friendly disposal systems.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0 h-100 text-center p-4 service-card">
+          <div class="mb-3">
+            <i class="bi bi-hospital fs-1 text-danger"></i>
+          </div>
+          <h5 class="fw-bold">Healthcare Support</h5>
+          <p class="text-muted">
+            Smart health centers and digital medical support services.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-5 text-center bg-light" id="contact">
+<div class="container">
+<h2 class="section-title mb-4">Contact Us</h2>
+
+<div class="row">
+
+<div class="col-md-6 text-start">
+
+<h5 class="mb-3">Office Address</h5>
+<p>
+Surat Smart City Development Limited<br>
+City Civic Centre, Surat - 395003<br>
+Gujarat, India
+</p>
+
+<p><strong>Phone:</strong> +91 261 1234567</p>
+<p><strong>Email:</strong> info@suratsmartcity.in</p>
+<p><strong>Working Hours:</strong> Mon - Fri (10:00 AM - 6:00 PM)</p>
+
+</div>
+
+<div class="col-md-6">
+<form>
+
+<input class="form-control mb-3" placeholder="Full Name" required>
+
+<input type="email" class="form-control mb-3" placeholder="Email Address" required>
+
+<input type="tel" class="form-control mb-3" placeholder="Mobile Number">
+
+<select class="form-control mb-3">
+<option>Select Subject</option>
+<option>Project Inquiry</option>
+<option>Tender Information</option>
+<option>Complaint</option>
+<option>General Query</option>
+</select>
+
+<textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+
+<button class="btn btn-gov w-100">Submit</button>
+
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<div class="container py-5">
+
+    <h1 class="section-title text-center mb-5">
+        Area Based Development Projects
+    </h1>
+
+    <div class="row">
+
+        <!-- LEFT SIDE -->
+        <div class="col-lg-6">
+
+            <!-- Circles -->
+            <div class="row text-center mb-4">
+                <div class="col-md-4">
+                    <div class="circle-box">
+                        <h3>3%</h3>
+                    </div>
+                    <div class="circle-label">3% City Area</div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="circle-box">
+                        <h3>10%</h3>
+                    </div>
+                    <div class="circle-label">10% City Population</div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="circle-box">
+                        <h3>16%</h3>
+                    </div>
+                    <div class="circle-label">16% GDP</div>
+                </div>
+            </div>
+
+            <!-- Info Box -->
+            <div class="info-box mt-4">
+                <p><strong>Total City Area:</strong> 326.515 Sq.Km.</p>
+
+                <p class="highlight">
+                    Retrofitting Area: 2167 acres (8.77 Sq.Km)
+                    includes 7 TP schemes
+                </p>
+
+                <p><strong>Present Population:</strong> 5 lakhs</p>
+                <p><strong>Floating Population:</strong> 1 lakh</p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="col-lg-6">
+
+            <img src="https://via.placeholder.com/500x300"
+                 alt="Area Map"
+                 class="map-img mb-3">
+
+            <img src="https://via.placeholder.com/500x300"
+                 alt="City Layout Map"
+                 class="map-img">
+
+        </div>
+
+    </div>
+
+    <!-- Description -->
+    <p class="description">
+        Surat Smart City focuses on development of a particular area that creates sustainable economic
+        development and high quality of life by smart interventions. It is envisaged that the area under
+        consideration will transform into a well-planned urban space with sustainable and rationally
+        incremental economic development and activity.
+    </p>
+
+</div>
+<!-- ================= PROJECT MODALS 1 TO 15 ================= -->
+
+<!-- Project 1 -->
+<!-- Project 1 -->
+<div class="modal fade" id="project1" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-primary text-white">
+<h5 class="modal-title">Smart Roads Infrastructure</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="img-fluid rounded mb-3">
+<p>Development of sensor-enabled smart roads for better traffic flow and safety.</p>
+<hr>
+<h6 class="fw-bold">Key Features:</h6>
+<ul>
+<li>LED Smart Street Lights</li>
+<li>Traffic Monitoring Sensors</li>
+<li>Smart Signals</li>
+<li>Accident Alert System</li>
+<li>Pedestrian Safety</li>
+</ul>
+<hr>
+<div class="row text-center">
+<div class="col-md-4"><h5 class="text-primary fw-bold">120 KM</h5><p>Road Developed</p></div>
+<div class="col-md-4"><h5 class="text-success fw-bold">35%</h5><p>Traffic Reduced</p></div>
+<div class="col-md-4"><h5 class="text-danger fw-bold">24/7</h5><p>Monitoring</p></div>
+</div>
+</div>
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+<button class="btn btn-primary">Learn More</button>
+</div>
+</div>
+</div>
+</div>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="modal fade" id="project2" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-success text-white">
+<h5 class="modal-title">Solar Energy Grid</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" class="img-fluid mb-3">
+<ul>
+<li>Rooftop Solar Panels</li>
+<li>Energy Monitoring</li>
+<li>Green Storage Units</li>
+<li>Low Carbon Model</li>
+<li>Smart Distribution</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="modal fade" id="project3" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-dark text-white">
+<h5 class="modal-title">Smart Surveillance</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="img-fluid mb-3">
+<ul>
+<li>Citywide CCTV</li>
+<li>Crime Analytics</li>
+<li>Traffic Monitoring</li>
+<li>24x7 Command Center</li>
+<li>AI Detection System</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 4 -->
+<div class="modal fade" id="project4" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-info text-white">
+<h5 class="modal-title">Riverfront Development</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="img-fluid mb-3">
+<ul>
+<li>Public Walkways</li>
+<li>Landscaping</li>
+<li>Recreation Zones</li>
+<li>Flood Control</li>
+<li>Tourism Boost</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 5 -->
+<div class="modal fade" id="project5" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-warning">
+<h5 class="modal-title">Smart Parking System</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df" class="img-fluid mb-3">
+<ul>
+<li>Real-Time Parking</li>
+<li>Mobile App Integration</li>
+<li>Automatic Billing</li>
+<li>Sensor Monitoring</li>
+<li>EV Charging</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 6 -->
+<div class="modal fade" id="project6" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Digital Governance Portal</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" 
+             class="img-fluid rounded mb-3">
+
+        <p>
+          The Digital Governance Portal is designed to provide seamless and transparent
+          government services to citizens through an online platform. 
+          It enhances efficiency, reduces paperwork, and ensures faster service delivery.
+        </p>
+
+        <hr>
+
+        <h6 class="fw-bold">Key Features:</h6>
+        <ul>
+          <li>Online Public Services Access</li>
+          <li>e-Tender & Procurement System</li>
+          <li>Online Tax & Utility Bill Payment</li>
+          <li>Complaint Registration & Tracking</li>
+          <li>Public Dashboard & Transparency Reports</li>
+        </ul>
+
+        <hr>
+
+        <h6 class="fw-bold">Project Objectives:</h6>
+        <ul>
+          <li>Promote transparency in administration</li>
+          <li>Reduce physical paperwork</li>
+          <li>Provide 24/7 citizen access</li>
+          <li>Improve response time of departments</li>
+        </ul>
+
+        <hr>
+
+        <div class="row text-center">
+          <div class="col-md-4">
+            <h5 class="text-primary fw-bold">1M+</h5>
+            <p>Users Registered</p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="text-success fw-bold">500K+</h5>
+            <p>Online Applications</p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="text-danger fw-bold">99%</h5>
+            <p>Service Efficiency</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-primary">Visit Portal</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Project 7 -->
+<div class="modal fade" id="project7" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-secondary text-white">
+<h5 class="modal-title">Smart Classrooms</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1497366216548-37526070297c" class="img-fluid mb-3">
+<ul>
+<li>Digital Boards</li>
+<li>Online Learning</li>
+<li>Smart Attendance</li>
+<li>Wi-Fi Campus</li>
+<li>Virtual Labs</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 8 -->
+<div class="modal fade" id="project8" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-danger text-white">
+<h5 class="modal-title">Public Wi-Fi Network</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="img-fluid mb-3">
+<ul>
+<li>Free Wi-Fi Zones</li>
+<li>High-Speed Internet</li>
+<li>Secure Network</li>
+<li>Smart Poles</li>
+<li>Digital Access</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 9 -->
+<div class="modal fade" id="project9" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-success text-white">
+<h5 class="modal-title">Waste Management</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" class="img-fluid mb-3">
+<ul>
+<li>Smart Bins</li>
+<li>Waste Tracking</li>
+<li>Recycling Units</li>
+<li>Clean City Mission</li>
+<li>Analytics Dashboard</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 10 -->
+<div class="modal fade" id="project10" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-primary text-white">
+<h5 class="modal-title">Smart Health Centers</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf" class="img-fluid mb-3">
+<ul>
+<li>Digital Records</li>
+<li>Online Appointment</li>
+<li>Telemedicine</li>
+<li>Health Monitoring</li>
+<li>Smart Ambulance</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 11 -->
+<div class="modal fade" id="project11" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-dark text-white">
+<h5 class="modal-title">Metro Connectivity</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" class="img-fluid mb-3">
+<ul>
+<li>Metro Expansion</li>
+<li>Smart Ticketing</li>
+<li>Integrated Transport</li>
+<li>Low Emission</li>
+<li>Traffic Reduction</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 12 -->
+<div class="modal fade" id="project12" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-info text-white">
+<h5 class="modal-title">Water Management</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="img-fluid mb-3">
+<ul>
+<li>Smart Water Meter</li>
+<li>Leak Detection</li>
+<li>Water Recycling</li>
+<li>IoT Monitoring</li>
+<li>24x7 Supply</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 13 -->
+<div class="modal fade" id="project13" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-warning">
+<h5 class="modal-title">Urban Housing</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" class="img-fluid mb-3">
+<ul>
+<li>Affordable Housing</li>
+<li>Green Buildings</li>
+<li>Smart Utilities</li>
+<li>Energy Efficient</li>
+<li>Urban Planning</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 14 -->
+<div class="modal fade" id="project14" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-secondary text-white">
+<h5 class="modal-title">Smart Traffic Control</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="img-fluid mb-3">
+<ul>
+<li>AI Signals</li>
+<li>Congestion Monitoring</li>
+<li>Vehicle Sensors</li>
+<li>Traffic Analytics</li>
+<li>Emergency Routes</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Project 15 -->
+<div class="modal fade" id="project15" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header bg-danger text-white">
+<h5 class="modal-title">Disaster Management</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="img-fluid mb-3">
+<ul>
+<li>Emergency Alert System</li>
+<li>Weather Monitoring</li>
+<li>Rescue Network</li>
+<li>Citizen Safety App</li>
+<li>Rapid Response Team</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ================= END ================= -->
+
+<footer class="text-center">
+<div class="container">
+<p>© 2026 Surat Smart City Development Limited | All Rights Reserved</p>
+<div>
+<a href="#" class="me-3">Facebook</a>
+<a href="#" class="me-3">Twitter</a>
+<a href="#">Instagram</a>
+</div>
+</div>
+</footer>
+
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+<script>
+const counters = document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+    const update=()=>{
+        const target=+counter.getAttribute('data-target');
+        const count=+counter.innerText;
+        const inc=target/200;
+        if(count<target){
+            counter.innerText=Math.ceil(count+inc);
+            setTimeout(update,10);
+        } else{
+            counter.innerText=target.toLocaleString();
+        }
+    }
+    update();
+});
+
+let topBtn=document.getElementById("topBtn");
+window.onscroll=function(){
+    topBtn.style.display=window.scrollY>300?"block":"none";
+};
+function topFunction(){
+    window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
